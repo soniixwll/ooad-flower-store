@@ -2,7 +2,7 @@ package ua.edu.ucu.apps.flowerstore.decorator;
 
 import ua.edu.ucu.apps.flowerstore.store.Item;
 
-/** TODO: see the price in the README. */
+/** Puts an item in a basket. */
 public class BasketDecorator extends ItemDecorator {
     public BasketDecorator(Item item) {
         super(item);
@@ -10,11 +10,11 @@ public class BasketDecorator extends ItemDecorator {
 
     @Override
     public double getPrice() {
-        throw new UnsupportedOperationException("TODO");
+        return item.getPrice() + 4;
     }
 
     @Override
     public String getDescription() {
-        throw new UnsupportedOperationException("TODO");
+        return item.getDescription() + ", in a basket";
     }
 }
